@@ -1,0 +1,27 @@
+[
+  {
+    "skill": "Data Science",
+    "category": "broad",
+    "expected_guidance": "Should progress from programming/statistics and data handling to visualization, machine learning and model evaluation."
+  },
+  {
+    "skill": "Pandas",
+    "category": "narrow",
+    "expected_guidance": "Should focus on Series/DataFrames, indexing, cleaning, transformation, grouping, merging and input/output."
+  },
+  {
+    "skill": "RAG Evaluation",
+    "category": "advanced",
+    "expected_guidance": "Should include retrieval and generation foundations, evaluation datasets, retrieval metrics, answer quality/faithfulness and iterative improvement."
+  },
+  {
+    "skill": "SQL",
+    "category": "specific",
+    "expected_guidance": "Should cover querying foundations, filtering, joins, aggregation, subqueries, window functions and optimization."
+  },
+  {
+    "skill": "Transformer Architecture",
+    "category": "advanced",
+    "expected_guidance": "Should include embeddings, attention, positional information, encoder/decoder structure, training objectives and model analysis."
+  }
+]
